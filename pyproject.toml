@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "challenge-6_group1"
+version = "1.0.0"
+description = "AutoEncoders & Representation Learning — Transportation & Traffic Safety"
+requires-python = ">=3.10"
+
+dependencies = [
+    # Deep learning
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+
+    # ML clásico y preprocesamiento
+    "scikit-learn>=1.3.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+
+    # Visualización
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+
+    # Dimensionality reduction
+    # NOTA: umap-learn NO viene con scikit-learn, se instala por separado
+    "umap-learn>=0.5.3",
+
+    # Jupyter
+    "notebook>=7.0.0",
+    "ipykernel>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=23.0",
+    "isort>=5.12",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

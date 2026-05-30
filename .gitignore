@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data — download from NHTSA
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# PyTorch checkpoints (large binary files)
+# Comment these out if you want to commit model weights
+# checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
